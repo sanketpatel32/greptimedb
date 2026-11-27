@@ -90,6 +90,7 @@ impl MitoEngine {
             edit,
             RegionEditKind::Import,
             *super::INGEST_PRELOAD_SST_CACHE,
+            None,
         )
         .await
     }
